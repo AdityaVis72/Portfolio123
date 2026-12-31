@@ -1,0 +1,1 @@
+Place your portrait photo named 'adityafinal.jpg' inside this assets/ folder so index.html can load it at assets/adityafinal.jpg.
